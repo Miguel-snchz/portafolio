@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="css/styles.css">
+<body>
+    <!--Input radio (Ocultos al inicio del body)-->
+    <input type="radio" name="navegacion" id="tab-inicio" class="tab-input">
+    <input type="radio" name="navegacion" id="tab-nosotros" class="tab-input">
+    <input type="radio" name="navegacion" id="tab-servicios" class="tab-input">
+    <input type="radio" name="navegacion" id="tab-potrafolio" class="tab-input">
+    <input type="radio" name="navegacion" id="tab-contacto" class="tab-input">
+
+<!--Header superior-->
+<header>
+    <div class="logo-area">
+        <img src="https://img.magnific.com/vector-gratis/silueta-cabeza-caballo-dibujada-mano_23-2150543017.jpg" alt="">
+        <h1>Horse Barber</h1>
+
+    </div>
+    <div class="header-info">
+        <span>Panel de control</span>
+    </div>
+</header>
+
+<!--Contenedor principal de la pagina-->
+<div class="app-container">
+    <!--Navegacion lateral (Izquierda)-->
+    <aside>
+        <h3>Menu principal</h3>
+        <label for="tab-inicio" class="tab-label">inicio</label>
+        <label for="tab-nosotros" class="tab-label">nosotros</label>
+        <label for="tab-servicios" class="tab-label">servicios</label>
+        <label for="tab-potrafolio" class="tab-label">portafolio</label>
+        <label for="tab-contacto" class="tab-label">contacto</label>
+    </aside>
+
+    <main><!--Contenido principal-->
+        <div id="panel-inicio" class="content-panel">
+            <h2>Bienvenido al inicio</h2>
+            <p>
+                En esta página puedes encontrar todo lo que necesitas para tu estilo: desde cortes clásicos y modernos hasta el mejor cuidado para tu barba, además de agendar tu cita de forma rápida.
+            </p>
+            <button>Iniciar Sesion</button>
+        </div>
+    <!--Nosotros-->
+        <div id="panel-nosotros" class="content-panel">
+            <h2>Nosotros</h2>
+            <table widht="100%" cellpading="20">
+            <tr>
+                <td width="24%" valign="top">
+                <div style="border: 1px solid #999; padding: 50px;">
+                    <h2>Propuesta de valor</h2>
+                    <p>Sabemos que la barbería actual ha evolucionado hasta convertirse en un espacio integral de cuidado personal y bienestar masculino. Ya no se trata únicamente de pasar la máquina o recortar.</p>
+                    <button>Leer mas</button>  
+                </div>  
+                </td>
+                <td width="24%" valign="top">
+                <div style="border: 1px solid #999; padding: 50px;">
+                     <h2>Mision</h2>
+                     <p>"Brindar una experiencia de barbería superior, combinando técnicas clásicas y modernas de corte y cuidado personal para realzar la mejor versión de cada cliente en un ambiente exclusivo y cercano"</p>
+                     <button>Leer mas</button>
+                </div>  
+                </td>
+                <td width="24%" valign="top">
+                <div style="border: 1px solid #999; padding: 50px;">
+                     <h2>Vision</h2>
+                     <p>"Ser la barbería referente en nuestra comunidad por la excelencia en el servicio, la calidad de nuestros acabados y la fidelidad de nuestros clientes, expandiendo nuestra marca con estilo y profesionalismo."</p>
+                     <button>Leer mas</button>
+                </div>  
+                </td>
+            </tr>        
+            </table>
+        </div>
+    <!--servicio-->
+        <div id="panel-servicios" class="content-panel">
+            <h2>Servicios</h2>
+            <p>Algunos de nuestros servicios son:</p>
+            <table width="100%" cellpading="10">
+            <tr>
+                <td width="33%" valign="top" border="1">
+                    <div style="border: 1px solid #999; padding: 15px; ">
+                        <p><img src="https://mmg.whatsapp.net/v/t62.7118-24/838594457_2575935112868028_6027733042101766326_n.enc?ccb=11-4&oh=01_Q5Aa5wFS8ujCmaROOmXuop-qEVdhSs3va_ZK6h-eVCDJrPwHfQ&oe=6AECB7CA&_nc_sid=5e03e0" alt="" width="350" height="200"></p>
+                        <h3>Corte con barba 💰35.000💰</h3>
+                        <p>corte tradicional con limpieza y estilo de barba</p>
+
+                    </div>
+                </td>
+                   
+                <td width="33%" valign="top" border="1">
+                    <div style="border: 1px solid #999; padding: 15px; ">
+                        <p><img src="https://mmg.whatsapp.net/v/t62.7118-24/838612338_1911382826504193_2927164623830917163_n.enc?ccb=11-4&oh=01_Q5Aa5wGl23Jaj52HzJ41uTwuhgStoMs7mTLOVJjWD4v4oiwwOw&oe=6AECBBCA&_nc_sid=5e03e0" alt="" width="350" height="200"></p>
+                        <h3>Productos para el cabello</h3>
+                        <p>Desde 20.000</p>                  
+                </td>
+            </tr>    
+            </table>    
+        </div>
+    <!--Contenido portafolio-->
+
+    <div id="panel-potrafolio" class="content-panel">
+    <h2>Portafolio</h2>
+    <p>Estos son algunos de nuestros cortes de cabello.</p>
+
+    <div class="portafolio">
+        <div>
+            <img src="https://www.cicericlippers.com/img/cms/corte-bald.jpg" alt="Corte degradado">
+            <h3>Corte degradado</h3>
+            <p>Un estilo moderno y limpio.</p>
+        </div>
+
+        <div>
+            <img src="https://i.pinimg.com/originals/5e/53/b9/5e53b90cb71ad32aa17cc5042090a7b2.jpg" alt="Corte clásico">
+            <h3>Corte clásico</h3>
+            <p>Un estilo elegante para cualquier ocasión.</p>
+        </div>
+
+        <div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx94FayTlcLbewUT1u9ZevTM_FaIkhPUeqpuul8bd28jMPpwJ6RK_22nb3&s=10" alt="Corte urbano">
+            <h3>Corte urbano</h3>
+            <p>Un estilo fresco y actual.</p>
+        </div>
+    </div>
+</div>
+
+    <!--Contenido contactos-->
+    <div id="panel-contacto" class="content-panel">
+        <h2>Contacto</h2>
+
+
+        <div class="contenedor">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAVd1fumB0Arl8lC3oHGNzvjiJn847-EatBWDbguMUpttdVBn02DiTn5Le&s=10" alt="">
+                <h2>Envianos un mensaje</h2>
+
+        <section class="formulario">
+
+            <input type="text" name="nombre" id="nombre">
+            <label for="correo">Correo Electronico</label>
+            <input type="text" name="correo" id="correo">
+            <label for="asunto">Asunto</label>
+            <input type="text" name="asunto" id="asunto">
+            <label for="mensaje">Mensaje</label>
+            <textarea name="mensaje" id="mensaje" rows=""></textarea>
+            <label for="nombre">Nombre</label>
+        <form>
+            <button type="submit">Enviar</button>
+        </form>
+        </section>
+        </div>
+
+    </div>
+
+
+</body>
+</html>

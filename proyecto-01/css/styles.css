@@ -1,0 +1,180 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f5fb;
+    color: #20243a;
+    margin: 0;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: #171b3d;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {
+    color: white;
+    font-size: 32px;
+    margin: 0;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #a99bff;
+}
+
+/* SECCIONES */
+section {
+    padding: 65px 40px;
+    text-align: center;
+}
+
+h2 {
+    color: #171b3d;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+section p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* INICIO */
+#inicio {
+    background-color: #e9eaff;
+    padding: 100px 30px;
+}
+
+#inicio h2 {
+    font-size: 40px;
+}
+
+#inicio p {
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+/* BOTONES */
+.boton {
+    display: inline-block;
+    background-color: #6655d9;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background-color: #4938b5;
+}
+
+/* CONTENEDORES */
+.contenedor {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+/* CATEGORIAS */
+.caja {
+    background-color: white;
+    width: 230px;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.caja:hover {
+    transform: translateY(-5px);
+}
+
+.caja h3 {
+    color: #6655d9;
+    font-size: 21px;
+}
+
+/* PRODUCTOS */
+.producto {
+    background-color: white;
+    width: 240px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+}
+
+.producto h3 {
+    color: #6655d9;
+}
+
+.imagen {
+    background-color: #eeeaff;
+    padding: 30px;
+    font-size: 55px;
+    border-radius: 12px;
+}
+
+/* SOBRE NOSOTROS */
+#nosotros {
+    background-color: #e9eaff;
+}
+
+/* CONTACTO */
+#contacto {
+    background-color: white;
+}
+
+/* PIE DE PAGINA */
+footer {
+    background-color: #171b3d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ADAPTACION A CELULARES */
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        padding: 40px 15px;
+    }
+
+    #inicio h2 {
+        font-size: 30px;
+    }
+
+}

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mi landing onepage - Tailwind</title>
+
+    <!-- CDN de Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white text-gray-800">
+
+    <!-- MENU DE NAVEGACION -->
+    <nav class="bg-gray-900 text-white fixed w-full top-0 z-10">
+        <div class="max-w-5xl mx-auto flex items-center justify-between px-4 py-3">
+
+            <a href="#inicio" class="font-bold text-lg">
+                Mikesanch
+            </a>
+
+            <ul class="hidden md:flex gap-6">
+                <li>
+                    <a href="#inicio" class="hover:text-green-400 transition">
+                        Inicio
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#servicios" class="hover:text-green-400 transition">
+                        Servicios
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#contactos" class="hover:text-green-400 transition">
+                        Contacto
+                    </a>
+                </li>
+            </ul>
+
+            <!-- BOton PARA MOVILES -->
+            <button id="botonMenu" class="md:hidden text-2xl">
+                ☰
+            </button>
+
+        </div>
+
+        <!-- MENU PARA MOVILES -->
+        <div id="menuMovil" class="hidden md:hidden px-4 pb-4">
+            <a href="#inicio" class="block py-2 hover:text-green-400">Inicio</a>
+            <a href="#servicios" class="block py-2 hover:text-green-400">Servicios</a>
+            <a href="#contactos" class="block py-2 hover:text-green-400">Contacto</a>
+        </div>
+    </nav>
+
+
+    <!-- PORTADA -->
+    <header id="inicio" class="bg-blue-700 text-white text-center pt-32 pb-20">
+
+        <div class="max-w-3xl mx-auto px-4">
+
+            <h1 class="text-4xl font-bold">
+                Aprendiz Miguel Sanchez
+            </h1>
+
+            <p class="text-lg text-blue-100 mt-3">
+                Estudiante del SENA - Análisis y Desarrollo de Software
+            </p>
+
+            <a href="#servicios"
+                class="inline-block bg-white text-blue-700 font-semibold px-6 py-3 rounded-lg mt-6 hover:bg-blue-100 transition">
+                Conoce más
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="max-w-5xl mx-auto px-4 py-16">
+
+        <h2 class="text-3xl font-bold text-center mb-10">
+            Servicios
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-6">
+
+            <div class="bg-white shadow rounded-lg p-6">
+
+                <h3 class="text-xl font-semibold mb-3">
+                    Diseño de páginas web
+                </h3>
+
+                <p class="text-gray-600">
+                    Creación de páginas web sencillas y atractivas para
+                    negocios y proyectos personales.
+                </p>
+
+            </div>
+
+            <div class="bg-white shadow rounded-lg p-6">
+
+                <h3 class="text-xl font-semibold mb-3">
+                    Soporte técnico
+                </h3>
+
+                <p class="text-gray-600">
+                    Ayuda con problemas básicos de computadores,
+                    programas y herramientas tecnológicas.
+                </p>
+
+            </div>
+
+            
+            <div class="bg-white shadow rounded-lg p-6">
+
+                <h3 class="text-xl font-semibold mb-3">
+                    Desarrollo de software
+                </h3>
+
+                <p class="text-gray-600">
+                    Desarrollo de soluciones básicas utilizando
+                    herramientas y lenguajes de programación.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PORTAFOLIO -->
+    <section id="portafolio" class="bg-gray-100 py-16">
+
+        <div class="max-w-5xl mx-auto px-4">
+
+            <h2 class="text-3xl font-bold text-center mb-10">
+                Portafolio
+            </h2>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+
+                <div class="border-2 border-gray-800 rounded-lg p-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJQarLykpWuAreFSsxvjxo-wqbxOCLXJOJLlOvCVuhJfR-hm5KF3LiL9Y&s=10"
+                    class="w-full rounded" alt="Proyecto 1">
+                </div>
+
+                <div class="border-2 border-gray-800 rounded-lg p-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJQarLykpWuAreFSsxvjxo-wqbxOCLXJOJLlOvCVuhJfR-hm5KF3LiL9Y&s=10"
+                    class="w-full rounded" alt="Proyecto 2">
+                </div>
+
+                <div class="border-2 border-gray-800 rounded-lg p-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJQarLykpWuAreFSsxvjxo-wqbxOCLXJOJLlOvCVuhJfR-hm5KF3LiL9Y&s=10"
+                    class="w-full rounded" alt="Proyecto 3">
+                </div>
+
+                <div class="border-2 border-gray-800 rounded-lg p-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJQarLykpWuAreFSsxvjxo-wqbxOCLXJOJLlOvCVuhJfR-hm5KF3LiL9Y&s=10"
+                    class="w-full rounded" alt="Proyecto 4">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACTO -->
+    <section id="contactos" class="py-16 bg-white">
+
+        <div class="max-w-xl mx-auto px-4">
+
+            <form class="bg-white border border-gray-300 rounded-xl shadow p-6">
+
+                <h2 class="text-3xl font-bold text-center mb-6">
+                    Envíanos un mensaje
+                </h2>
+
+                <div class="mb-4">
+                    <label for="nombre" class="block font-semibold mb-2">
+                        Nombre
+                    </label>
+
+                    <input type="text" id="nombre" name="nombre"
+                    placeholder="Escribe tu nombre"
+                    class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+
+                <div class="mb-4">
+                    <label for="correo" class="block font-semibold mb-2">
+                        Correo electrónico
+                    </label>
+
+                    <input type="email" id="correo" name="correo"
+                    placeholder="Escribe tu correo"
+                    class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+
+                <div class="mb-4">
+                    <label for="mensaje" class="block font-semibold mb-2">
+                        Mensaje
+                    </label>
+
+                    <textarea id="mensaje" name="mensaje" rows="5"
+                    placeholder="Escribe tu mensaje"
+                    class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                </div>
+
+                <button type="submit"
+                class="w-full bg-blue-700 text-white font-semibold py-3 rounded-lg hover:bg-blue-800 transition">
+                    Enviar mensaje
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <footer class="bg-gray-900 text-white text-center py-6">
+
+        <p class="font-bold text-lg mb-2">
+            Mikesanch
+        </p>
+
+        <p class="mb-2">
+            Aprendiz SENA - Análisis y Desarrollo de Software
+        </p>
+
+        <p class="text-gray-400">
+            © 2026 Mikesanch. Todos los derechos reservados.
+        </p>
+
+        <p class="mt-2">
+            Sitio construido con Tailwind CSS
+        </p>
+
+    </footer>
+
+
+    <!-- SCRIPT para el menu movil -->
+    <script>
+        const botonMenu = document.getElementById("botonMenu");
+        const menuMovil = document.getElementById("menuMovil");
+
+        botonMenu.addEventListener("click", function() {
+            menuMovil.classList.toggle("hidden");
+        });
+
+        const enlaces = menuMovil.querySelectorAll("a");
+
+        enlaces.forEach(function(enlace) {
+            enlace.addEventListener("click", function() {
+                menuMovil.classList.add("hidden");
+            });
+        });
+    </script>
+
+</body>
+</html>

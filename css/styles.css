@@ -1,0 +1,458 @@
+:root {
+    --color-primario: #ffffff;
+    --color-fondo-pagina: rgb(53, 53, 129);
+    --color-fondo-caja: #d5dae2;
+    --color-texto: #080e1b;
+    --color-arriba: #9a94bd;
+    --espaciado: 16px;
+    --radio-borde: 16px;
+}
+
+.oscuro {
+    --color-primario: #ffffff;
+    --color-fondo-pagina: rgba(18, 20, 60, 0.933);
+    --color-fondo-caja: #4e6291;
+    --color-texto: #fcfbfb;
+    --color-arriba: #554b85;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-fondo-pagina);
+    color: var(--color-texto);
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    transition: 0.3s;
+}
+
+main {
+    min-height: 75vh;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ENCABEZADO */
+
+header {
+    background-color: #171b3d;
+    padding: 20px 40px;
+}
+
+.navbeba {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #ffffff;
+    font-size: 16px;
+}
+
+nav a:hover,
+nav a.activo {
+    color: #b1abdb;
+}
+
+/* BOTON DE TEMA */
+
+#tema {
+    padding: 12px 20px;
+    border-radius: var(--radio-borde);
+    cursor: pointer;
+    border: none;
+    font-size: 16px;
+}
+
+/* INICIO */
+
+.inicio {
+    padding: 80px 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 40px;
+}
+
+.texto {
+    max-width: 550px;
+}
+
+.soy {
+    color: white;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.migue {
+    color: #b1abdb;
+    font-size: 45px;
+    margin-top: 0;
+}
+
+.texto h2 {
+    color: white;
+    font-size: 25px;
+}
+
+.texto p {
+    color: var(--color-primario);
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.imagen-principal img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #9a94bd;
+}
+
+/* BOTONES */
+
+.botones-inicio {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.boton-principal,
+.boton-secundario {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+}
+
+.boton-principal {
+    background-color: #b1abdb;
+    color: #171b3d;
+}
+
+.boton-secundario {
+    border: 2px solid #b1abdb;
+    color: white;
+}
+
+.boton-principal:hover,
+.boton-secundario:hover {
+    opacity: 0.8;
+}
+
+/* TITULOS DE PAGINA */
+
+.pagina {
+    padding: 45px 6%;
+}
+
+.titulo-pagina {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.titulo-pagina h1 {
+    color: #b1abdb;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.titulo-pagina p {
+    color: white;
+    font-size: 18px;
+}
+
+/* PROYECTOS DESTACADOS */
+
+.proyectos-destacados {
+    padding: 50px 6%;
+    text-align: center;
+}
+
+.proyectos-destacados h2 {
+    color: #b1abdb;
+    font-size: 32px;
+}
+
+.subtitulo {
+    color: white;
+    margin-bottom: 35px;
+}
+
+.contenedor-proyectos,
+.galeria-proyectos,
+.galeria-habilidades,
+.informacion-extra {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.tarjeta-proyecto,
+.caja-informacion,
+.caja-habilidad {
+    background-color: var(--color-fondo-caja);
+    color: var(--color-texto);
+    padding: 25px;
+    border-radius: var(--radio-borde);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.tarjeta-proyecto:hover,
+.caja-informacion:hover,
+.caja-habilidad:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta-proyecto h2,
+.tarjeta-proyecto h3 {
+    color: #353581;
+}
+
+.tarjeta-proyecto p,
+.caja-informacion p,
+.caja-habilidad p {
+    line-height: 1.6;
+}
+
+.tarjeta-proyecto a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #353581;
+    font-weight: bold;
+}
+
+.imagen-proyecto {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.icono-proyecto {
+    font-size: 55px;
+    margin: 15px;
+}
+
+.tecnologia {
+    display: inline-block;
+    background-color: #9a94bd;
+    color: #171b3d;
+    padding: 8px 12px;
+    border-radius: 20px;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* SOBRE MI */
+
+.sobre-contenido {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    margin-bottom: 50px;
+}
+
+.sobre-imagen img {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 5px solid #9a94bd;
+}
+
+.sobre-texto {
+    color: white;
+    line-height: 1.7;
+}
+
+.sobre-texto h2 {
+    color: #b1abdb;
+}
+
+/* HABILIDADES */
+
+.galeria-habilidades {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.caja-habilidad h2 {
+    color: #353581;
+}
+
+/* CONTACTO */
+
+.contacto-contenido {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.contacto-texto {
+    color: white;
+    line-height: 1.8;
+}
+
+.contacto-texto h2 {
+    color: #b1abdb;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: var(--color-fondo-caja);
+    padding: 25px;
+    border-radius: var(--radio-borde);
+}
+
+.formulario label {
+    font-weight: bold;
+    color: #171b3d;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #9a94bd;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.formulario textarea {
+    resize: vertical;
+}
+
+#respuesta-formulario {
+    color: #171b3d;
+    font-weight: bold;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background-color: #171b3d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* MODO OSCURO */
+
+.oscuro header,
+.oscuro footer {
+    background-color: #080b20;
+}
+
+.oscuro .migue {
+    color: #b99aff;
+}
+
+.oscuro .tarjeta-proyecto,
+.oscuro .caja-informacion,
+.oscuro .caja-habilidad,
+.oscuro .formulario {
+    background-color: var(--color-fondo-caja);
+    color: white;
+}
+
+.oscuro .tarjeta-proyecto h2,
+.oscuro .tarjeta-proyecto h3,
+.oscuro .tarjeta-proyecto a,
+.oscuro .caja-habilidad h2,
+.oscuro .formulario label,
+.oscuro #respuesta-formulario {
+    color: white;
+}
+
+/* DISEÑO RESPONSIVO */
+
+@media (max-width: 900px) {
+    .contenedor-proyectos,
+    .galeria-proyectos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .galeria-habilidades {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .inicio {
+        padding: 50px 25px;
+    }
+}
+
+@media (max-width: 650px) {
+    header {
+        padding: 20px;
+    }
+
+    .navbeba {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .inicio,
+    .sobre-contenido {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .imagen-principal img {
+        width: 220px;
+        height: 220px;
+    }
+
+    .migue {
+        font-size: 35px;
+    }
+
+    .contenedor-proyectos,
+    .galeria-proyectos,
+    .galeria-habilidades,
+    .informacion-extra,
+    .contacto-contenido {
+        grid-template-columns: 1fr;
+    }
+
+    .titulo-pagina h1 {
+        font-size: 32px;
+    }
+
+    .botones-inicio {
+        justify-content: center;
+    }
+}
