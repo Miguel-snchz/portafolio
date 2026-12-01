@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurante26</title>
+<style>
+* { box-sizing: border-box; }
+body { margin:0; font-family:Arial,sans-serif; background:#f2f2f7; color:#202038; }
+header { background:#171b3d; padding:18px 7%; }
+header a { color:white; text-decoration:none; font-weight:bold; }
+main { max-width:1050px; margin:35px auto; padding:25px; }
+h1 { color:#353581; text-align:center; }
+p { line-height:1.6; }
+.volver { display:inline-block; margin:10px 0 25px; color:#353581; }
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+article{background:white;padding:20px;border-radius:12px}
+article h2{color:#353581}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><a href="../proyectos.html">← Volver a mis proyectos</a></header>
+<main>
+<h1>Restaurante26</h1>
+<p>Proyecto académico de bases de datos para organizar la información de un restaurante.</p>
+<section class="grid">
+<article><h2>Clientes</h2><p>Almacena los datos básicos de las personas que visitan el restaurante.</p></article>
+<article><h2>Platos</h2><p>Registra el nombre, precio y descripción de los platos del menú.</p></article>
+<article><h2>Pedidos</h2><p>Permite relacionar los clientes con los pedidos realizados.</p></article>
+<article><h2>Consultas SQL</h2><p>Se practican consultas SELECT, filtros, agrupaciones y subconsultas.</p></article>
+</section>
+<p><strong>Tecnologías:</strong> MySQL y phpMyAdmin.</p>
+</main>
+</body>
+</html>
