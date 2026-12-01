@@ -141,6 +141,7 @@ nav a.activo {
 .boton-secundario {
     display: inline-block;
     padding: 13px 22px;
+    margin-top: 20px;
     border-radius: 12px;
     font-size: 16px;
     cursor: pointer;
@@ -185,6 +186,11 @@ nav a.activo {
 }
 
 /* PROYECTOS DESTACADOS */
+
+.proyectos {
+text-align: center;
+
+}
 
 .proyectos-destacados {
     padding: 50px 6%;
