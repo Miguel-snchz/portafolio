@@ -316,12 +316,10 @@ text-align: center;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 40px;
-    align-items: start;
 }
 
 .contacto-texto {
     color: white;
-    line-height: 1.8;
 }
 
 .contacto-texto h2 {
