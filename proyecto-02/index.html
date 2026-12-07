@@ -4,9 +4,43 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-</head>
 <link rel="stylesheet" href="css/styles.css">
+
+<style>
+    body {
+        padding-top: 60px;
+    }
+
+    .volver-inicio {
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        z-index: 99999;
+        padding: 10px 17px;
+        background-color: #b8d4e8;
+        color: #203247;
+        border: 1px solid #d5e5f1;
+        border-radius: 25px;
+        text-decoration: none;
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+        font-weight: bold;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
+    }
+
+    .volver-inicio:hover {
+        background-color: #ffffff;
+        color: #203247;
+    }
+
+    @media print {
+        .volver-inicio { display: none; }
+    }
+</style>
+
+</head>
 <body>
+    <a href="../index.html" class="volver-inicio">← Volver al inicio</a>
     <!--Input radio (Ocultos al inicio del body)-->
     <input type="radio" name="navegacion" id="tab-inicio" class="tab-input">
     <input type="radio" name="navegacion" id="tab-nosotros" class="tab-input">

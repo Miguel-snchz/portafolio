@@ -1,259 +1,64 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ModaStock | Catálogo Digital</title>
-
+    <title>SocialStock | Tu negocio organizado</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
-
 <body>
+    <a href="../index.html" class="volver-inicio">← Volver al inicio</a>
 
-    <!-- ENCABEZADO -->
     <header>
-
         <h1>SocialStock</h1>
-
         <nav>
-            <a href="#inicio">Inicio</a>
-            <a href="#usuarios">Ingresar</a>
-            <a href="#categorias">Categorías</a>
-            <a href="#productos">Productos</a>
-            <a href="#nosotros">Nosotros</a>
+            <a href="index.html" class="activo">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="productos.html">Productos</a>
+            <a href="contactos.html">Contacto</a>
+            <button id="tema">🌙 Modo oscuro</button>
         </nav>
-
     </header>
 
-
-    <!-- PRESENTACION -->
-    <section id="inicio">
-
-        <h2>Todo tu negocio en un solo lugar</h2>
-
-        <p>
-            Organiza tus productos, controla tus existencias
-            y comparte tu catálogo digital con tus clientes.
-            Administra tu negocio de una manera sencilla y organizada.
-        </p>
-
-        <a href="#usuarios" class="boton">
-            Comenzar ahora
-        </a>
-
-    </section>
-
-
-    <!-- SELECCION DE USUARIO -->
-    <section id="usuarios">
-
-        <h2>Bienvenido a ModaStock</h2>
-
-        <p>
-            Selecciona el tipo de usuario para ingresar a la plataforma.
-        </p>
-
-        <div class="contenedor">
-
-            <!-- VENDEDOR -->
-            <div class="caja">
-
-                <h3>🏪 Soy vendedor</h3>
-
-                <p>
-                    Administra tus productos, actualiza precios,
-                    controla existencias y organiza tu catálogo.
-                </p>
-
-                <a href="vendedor.html" class="boton">
-                    Ingresar como vendedor
-                </a>
-
+    <main>
+        <section class="contenido hero">
+            <div class="hero-texto">
+                <span class="etiqueta">Organiza · Administra · Crece</span>
+                <h2>Todo tu negocio en un solo lugar</h2>
+                <p>Organiza tus productos, controla tus existencias y comparte tu catálogo digital con tus clientes. Administra tu negocio de una manera sencilla y organizada.</p>
+                <a href="productos.html" class="boton">Conocer productos</a>
             </div>
-
-
-            <!-- CLIENTE -->
-            <div class="caja">
-
-                <h3>🛍️ Soy cliente</h3>
-
-                <p>
-                    Explora los productos, consulta precios,
-                    conoce sus características y encuentra lo que buscas.
-                </p>
-
-                <a href="cliente.html" class="boton">
-                    Ingresar como cliente
-                </a>
-
+            <div class="hero-imagen">
+                <img src="SocialStock_ Impulsa tu negocio.png" alt="Presentación de SocialStock">
             </div>
+        </section>
 
-        </div>
-
-    </section>
-
-
-    <!-- CATEGORIAS -->
-    <section id="categorias">
-
-        <h2>Explora nuestras categorías</h2>
-
-        <p>
-            Diferentes tipos de productos organizados
-            para facilitar su búsqueda.
-        </p>
-
-        <div class="contenedor">
-
-            <div class="caja">
-                <h3>👕 Ropa</h3>
-                <p>Camisetas, pantalones y prendas de vestir.</p>
+        <section class="contenido seccion">
+            <h2>Haz crecer tu negocio con orden</h2>
+            <p class="seccion-intro">SocialStock te ayuda a tener la información de tus productos organizada y a mostrar tu catálogo de una forma clara.</p>
+            <div class="beneficios">
+                <article class="tarjeta">
+                    <div class="icono">📦</div>
+                    <h3>Organiza tus productos</h3>
+                    <p>Ten los productos de tu negocio reunidos en un mismo lugar.</p>
+                </article>
+                <article class="tarjeta">
+                    <div class="icono">📊</div>
+                    <h3>Controla tus existencias</h3>
+                    <p>Consulta las unidades disponibles de cada producto.</p>
+                </article>
+                <article class="tarjeta">
+                    <div class="icono">🛍️</div>
+                    <h3>Comparte tu catálogo</h3>
+                    <p>Presenta tus productos y precios de una manera sencilla.</p>
+                </article>
             </div>
+        </section>
+    </main>
 
-            <div class="caja">
-                <h3>💍 Accesorios</h3>
-                <p>Pulseras, cadenas y complementos.</p>
-            </div>
-
-            <div class="caja">
-                <h3>💄 Cosméticos</h3>
-                <p>Maquillaje y productos de belleza.</p>
-            </div>
-
-            <div class="caja">
-                <h3>🎧 Tecnología</h3>
-                <p>Audífonos y artículos tecnológicos.</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- PRODUCTOS DESTACADOS -->
-    <section id="productos">
-
-        <h2>Productos destacados</h2>
-
-        <p>
-            Conoce algunos ejemplos de los productos
-            que podrás encontrar en nuestro catálogo.
-        </p>
-
-        <div class="contenedor">
-
-            <div class="producto">
-
-                <div class="imagen">👕</div>
-
-                <h3>Camiseta básica</h3>
-
-                <p>Negra - Tallas M y L</p>
-
-                <h3>$35.000</h3>
-
-                <p>Disponibles: 7 unidades</p>
-
-            </div>
-
-
-            <div class="producto">
-
-                <div class="imagen">💍</div>
-
-                <h3>Pulsera dorada</h3>
-
-                <p>Color dorado - Talla única</p>
-
-                <h3>$15.000</h3>
-
-                <p>Disponibles: 10 unidades</p>
-
-            </div>
-
-
-            <div class="producto">
-
-                <div class="imagen">💄</div>
-
-                <h3>Labial</h3>
-
-                <p>Tono 03 - Rojo</p>
-
-                <h3>$20.000</h3>
-
-                <p>Disponibles: 5 unidades</p>
-
-            </div>
-
-
-            <div class="producto">
-
-                <div class="imagen">🎧</div>
-
-                <h3>Audífonos</h3>
-
-                <p>Negros - Bluetooth</p>
-
-                <h3>$65.000</h3>
-
-                <p>Disponibles: 4 unidades</p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- SOBRE NOSOTROS -->
-    <section id="nosotros">
-
-        <h2>¿Qué es ModaStock?</h2>
-
-        <p>
-            ModaStock es una aplicación web creada para ayudar
-            a pequeños vendedores que comercializan sus productos
-            mediante redes sociales y aplicaciones de mensajería.
-
-            Nuestro propósito es facilitar la organización de
-            productos, precios y existencias mediante un catálogo
-            digital sencillo y fácil de utilizar.
-        </p>
-
-    </section>
-
-
-    <!-- CONTACTO -->
-    <section id="contacto">
-
-        <h2>¿Necesitas ayuda?</h2>
-
-        <p>
-            Estamos trabajando para ofrecer una experiencia
-            sencilla y organizada para vendedores y clientes.
-        </p>
-
-    </section>
-
-
-    <!-- PIE DE PAGINA -->
     <footer>
-
-        <h3>ModaStock</h3>
-
-        <p>
-            Organiza, administra y comparte tu catálogo.
-        </p>
-
-        <p>
-            © 2026 ModaStock - Todos los derechos reservados.
-        </p>
-
+        <p>© 2026 SocialStock | Organiza tu negocio</p>
     </footer>
-
+    <script src="js/app.js"></script>
 </body>
-
 </html>
-

@@ -5,8 +5,42 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Bootstrap demo</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-  </head>
+  
+<style>
+    body {
+        padding-top: 60px;
+    }
+
+    .volver-inicio {
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        z-index: 99999;
+        padding: 10px 17px;
+        background-color: #b8d4e8;
+        color: #203247;
+        border: 1px solid #d5e5f1;
+        border-radius: 25px;
+        text-decoration: none;
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+        font-weight: bold;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
+    }
+
+    .volver-inicio:hover {
+        background-color: #ffffff;
+        color: #203247;
+    }
+
+    @media print {
+        .volver-inicio { display: none; }
+    }
+</style>
+
+</head>
   <body>
+    <a href="../index.html" class="volver-inicio">← Volver al inicio</a>
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top" id="menu">
         <div class="container">
             <a href="#inicio" class="navbar-brand">Mikesanch</a>

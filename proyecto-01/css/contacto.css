@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f5fb;
+    color: #20243a;
+    margin: 0;
+}
+
+.contenedor{
+    margin: 0 30px 30px 30px;
+    overflow: hidden;
+    width: 60%;
+    height: 100%;
+}
+
+.formulario{
+    float: right !important;
+    height: 60%;
+    width: 40%;
+    padding: 25px;
+    border:2px solid #44444444;
+    border-radius: 10px;
+}
+
+
+label{
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+
+
+button:hover{
+    background-color: #888;
+}

@@ -1,0 +1,168 @@
+:root {
+    --color-primario:#fff;
+    --color-fondo-pagina: linear-gradient(135deg, blue, purple);
+    --color-fondo-caja:#d5dae2;
+    --color-texto:#080e1b;
+    --color-arriba:#9a94bd;
+    --espaciado: 16px;
+    --radio-borde: 16px;
+}
+
+.oscuro{
+    --color-primario: linear-gradient(135deg, blue, purple);
+    --color-fondo-pagina:rgba(126, 105, 158, 0.933);
+    --color-fondo-tarjeta:#4e6291;
+    --color-texto:#fcfbfb;
+    --color-texto-secundario:#554141;   
+}
+
+body {
+    background-color: var(--color-fondo-pagina);
+    color: var(--color-texto);
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+h1{
+    text-align: center;
+    color: var(--color-texto);
+}
+
+header{
+    background: var(--color-arriba);
+    padding: var(--espaciado);
+    margin: var(--espaciado);
+    border-radius: var(--radio-borde);
+}
+
+/* Estilo del logo */
+.logo {
+    /* Tamaño del emoji del logo */
+    font-size: 30px;
+}
+
+nav {
+    /* Alinea el menú a la derecha */
+    text-align: right;
+}
+
+nav a {
+    /* Color de los enlaces */
+    color: var(--color-texto);
+
+    /* Quita la línea debajo de los enlaces */
+    text-decoration: none;
+
+    /* Deja espacio entre los enlaces */
+    margin: 10px;
+
+    /* Tamaño del texto */
+    font-size: var(--espaciado);
+}
+
+h2 {
+    /* Centra el texto */
+    text-align: center;
+
+    /* Color blanco para el texto */
+    color: rgb(0, 0, 0);
+
+    /* Tamaño del texto */
+    font-size: 45px;
+
+    /* Deja espacio en la parte superior */
+    margin-top: 70px;
+}
+
+/* Estilo de la descripción */
+.descripcion {
+    /* Centra el texto */
+    text-align: center;
+
+    /* Tamaño de la letra */
+    font-size: 20px;
+
+    /* Color del texto */
+    color: black;
+}
+
+/* Estilo del botón Comenzar */
+#Comenzar{
+    width: 120px;
+    padding: 10px 20px;
+    border-radius: var(--radio-borde);
+    cursor: pointer;
+    border: none;
+    padding: 15px;
+
+    /* Redondea las esquinas del botón */
+    border-radius: 20px;
+
+    /* Tamaño del texto */
+    font-size: 18px;
+
+    /* Hace que el botón ocupe su propia línea */
+    display: block;
+
+    /* Centra el botón y deja espacio arriba y abajo */
+    margin: 30px auto;
+
+
+
+}
+
+/* sección que contiene las cajas */
+#Cajas {
+    /* Centra las cajas */
+    text-align: center;
+
+    /* Deja espacio en la parte superior */
+    margin-top: 50px;
+}
+
+/* Estilo general de cada caja de servicios */
+.caja {
+    /* Color de fondo de las cajas */
+    background-color: var(--color-fondo-caja);
+
+    /* Ancho de cada caja */
+    width: 25%;
+
+    /* Espacio dentro de cada caja */
+    padding: 20px;
+
+    /* Espacio por fuera de cada caja */
+    margin: 10px;
+
+    /* Redondea las esquinas */
+    border-radius: 10px;
+
+    /* Permite que las cajas estén una al lado de otra */
+    display: inline-block;
+
+    /* Alinea las cajas por la parte superior */
+    vertical-align: top;
+}
+
+/* Estilo de los títulos dentro de las cajas */
+.caja h3 {
+    /* Color de los títulos */
+    color: #102747;
+}
+
+/* Estilo de los párrafos dentro de las cajas */
+.caja p {
+    /* Color del texto */
+    color: black;
+
+    /* Tamaño de la letra */
+    font-size: 16px;
+}
+
+/* Cambia el color del botón cuando se pasa el cursor */
+button:hover {
+    background-color: #6a55b6;
+}
+
+
+

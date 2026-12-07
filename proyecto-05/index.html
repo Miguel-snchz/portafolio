@@ -1,32 +1,133 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>10 cortes de pelo</title>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--navegador -->
+    <title>Los MASMELOS</title>
+
+    <!-- Conecta el HTML con el CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
 <style>
-* { box-sizing: border-box; }
-body { margin:0; font-family:Arial,sans-serif; background:#f2f2f7; color:#202038; }
-header { background:#171b3d; padding:18px 7%; }
-header a { color:white; text-decoration:none; font-weight:bold; }
-main { max-width:1050px; margin:35px auto; padding:25px; }
-h1 { color:#353581; text-align:center; }
-p { line-height:1.6; }
-.volver { display:inline-block; margin:10px 0 25px; color:#353581; }
-.intro{text-align:center;max-width:700px;margin:0 auto 28px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-article{background:white;padding:20px;border-radius:14px;box-shadow:0 3px 12px #0001}
-article h2{color:#353581;margin:8px 0}
-.numero{font-size:25px;font-weight:bold;color:#9a94bd}
-@media(max-width:600px){.grid{grid-template-columns:1fr}}
+    body {
+        padding-top: 60px;
+    }
+
+    .volver-inicio {
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        z-index: 99999;
+        padding: 10px 17px;
+        background-color: #b8d4e8;
+        color: #203247;
+        border: 1px solid #d5e5f1;
+        border-radius: 25px;
+        text-decoration: none;
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+        font-weight: bold;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
+    }
+
+    .volver-inicio:hover {
+        background-color: #ffffff;
+        color: #203247;
+    }
+
+    @media print {
+        .volver-inicio { display: none; }
+    }
 </style>
+
 </head>
+
 <body>
-<header><a href="../proyectos.html">← Volver a mis proyectos</a></header>
-<main>
-<h1>10 cortes de pelo que puedes probar</h1>
-<p class="intro">Una pequeña guía de estilos masculinos. Elige el que más se adapte a tu personalidad y consulta con tu barbero.</p>
-<section class="grid"><article><div class="numero">01</div><h2>1. Degradado bajo</h2><p>Un corte discreto donde el degradado comienza cerca de las orejas.</p></article><article><div class="numero">02</div><h2>2. Degradado medio</h2><p>Un estilo equilibrado con laterales cortos y parte superior más larga.</p></article><article><div class="numero">03</div><h2>3. Degradado alto</h2><p>Laterales muy cortos que generan un contraste marcado.</p></article><article><div class="numero">04</div><h2>4. Corte clásico</h2><p>Un estilo tradicional, ordenado y fácil de mantener.</p></article><article><div class="numero">05</div><h2>5. Texturizado</h2><p>La parte superior se lleva con textura y movimiento.</p></article><article><div class="numero">06</div><h2>6. French crop</h2><p>Flequillo corto hacia adelante y laterales degradados.</p></article><article><div class="numero">07</div><h2>7. Pompadour</h2><p>Volumen en la parte superior peinado hacia atrás.</p></article><article><div class="numero">08</div><h2>8. Buzz cut</h2><p>Cabello muy corto y uniforme en toda la cabeza.</p></article><article><div class="numero">09</div><h2>9. Mullet moderno</h2><p>Más corto en los lados y con longitud en la parte posterior.</p></article><article><div class="numero">10</div><h2>10. Corte con raya</h2><p>Estilo clásico con una línea marcada a un lado.</p></article></section>
-</main>
+    <a href="../index.html" class="volver-inicio">← Volver al inicio</a>
+
+    <!-- Título de la página -->
+    <h1>Los MASMELOS</h1>
+
+    <!-- Encabezado que contiene el logo y el menú -->
+    <header>
+
+        <div class="logo">⚽</div>
+
+        <!-- Menú de navegación de la página -->
+        <nav>
+
+            <a href="#inicio">Inicio</a>
+            <a href="#soluciones">Soluciones</a>
+            <a href="#precios">Precios</a>
+            <a href="#nosotros">Sobre nosotros</a>
+            <a href="#contacto">Contacto</a>
+
+        </nav>
+    </header>
+
+    <!-- Sección principal de inicio -->
+    <section id="inicio">
+
+        <!-- Nombre que aparece de titulo en la seccion -->
+        <h2>Jose Miguel Sanchez Uribe</h2>
+
+        <!-- Descripción de los servicios de la barbería -->
+        <p class="descripcion">
+            En LOS MASMELOS ofrecemos cortes modernos y estilos
+            que se adaptan a cada persona.
+        </p>
+
+        <!-- Botón comenzar -->
+        <button id="Comenzar">Comenzar</button>
+
+        <!-- Sección que contiene las cajas de los servicios -->
+        <section id="Cajas">
+
+            <!-- Primera caja: corte con barba y su precio -->
+            <div class="caja" id="precios">
+
+                <h3>✂️ Corte con barba $35.000</h3>
+
+                <p>
+                    Enmarca y define tu rostro, dándole una
+                    estructura fuerte y masculina.
+                </p>
+
+            </div>
+
+            <!-- Segunda caja: corte clásico -->
+            <div class="caja" id="soluciones">
+
+                <h3>💈 Corte clásico</h3>
+
+                <p>
+                    Un estilo tradicional para lucir bien
+                    en cualquier ocasión.
+                </p>
+
+            </div>
+
+            <!-- Tercera caja: cortes modernos -->
+            <div class="caja" id="contacto">
+
+                <h3>🔥 Cortes modernos</h3>
+
+                <p>
+                    Encuentra un estilo moderno que se adapte
+                    a tus gustos y personalidad.
+                </p>
+
+            </div>
+
+        </section>
+
+    </section>
+
 </body>
+<script src="js/act.js"></script>
 </html>
+

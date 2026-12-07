@@ -1,36 +1,411 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Restaurante26</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hoja de vida - José Miguel Sánchez</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #eeeeee;
+            font-family: Arial, sans-serif;
+            color: #333;
+            padding: 30px 10px;
+        }
+
+        .hoja {
+            max-width: 1000px;
+            margin: auto;
+            background-color: white;
+            box-shadow: 0 5px 20px #999;
+        }
+
+        .encabezado {
+    background-color: #15334d;
+    color: white;
+    padding: 25px;
+    min-height: 195px;
+    display: flex;
+    align-items: center;
+
+      }
+
+        .encabezado h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+      }
+
+        .encabezado p {
+    color: #d4dce3;
+    margin-bottom: 5px;
+      }
+
+        .lateral {
+            background-color: #e3e6e9;
+            padding: 25px 20px;
+      }
+
+        .principal {
+            padding: 25px 20px;
+      }
+
+        .derecha {
+            background-color: #f7f7f7;
+            padding: 25px 18px;
+      }
+
+        .titulo {
+            background-color: #444444;
+            color: white;
+            padding: 7px 10px;
+            font-size: 16px;
+            border-radius: 5px;
+            margin-bottom: 12px;
+            margin-top: 18px;
+      }
+
+        .lateral h3 {
+            font-size: 18px;
+            margin-top: 20px;
+        }
+
+        .lateral p, .lateral li {
+            font-size: 13px;
+        }
+
+        .lateral ul {
+            padding-left: 20px;
+        }
+
+        .dato {
+            font-size: 13px;
+            margin-bottom: 10px;
+            overflow-wrap: anywhere;
+        }
+
+        .experiencia, .formacion, .curso {
+            margin-bottom: 15px;
+            font-size: 13px;
+        }
+
+        .fecha {
+            color: #777;
+            font-size: 12px;
+        }
+
+        .habilidad {
+            margin-bottom: 10px;
+            font-size: 12px;
+        }
+
+        .barra {
+            height: 6px;
+            background-color: #d3d3d3;
+            border-radius: 5px;
+            margin-top: 5px;
+        }
+
+        .progreso {
+            height: 6px;
+            background-color: #53616b;
+            border-radius: 5px;
+        }
+
+        .proyecto {
+            background-color: white;
+            border-radius: 8px;
+            padding: 13px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 7px #cccccc;
+            font-size: 12px;
+        }
+
+        .proyecto h4 {
+            font-size: 15px;
+            color: #15334d;
+        }
+
+        .boton {
+            display: block;
+            background-color: #15334d;
+            color: white;
+            text-decoration: none;
+            text-align: center;
+            padding: 10px;
+            border-radius: 6px;
+            margin-top: 10px;
+            font-size: 13px;
+        }
+
+        .boton:hover {
+            background-color: #285575;
+            color: white;
+        }
+
+        .foto {
+            width: 115px;
+            height: 135px;
+            object-fit: cover;
+            border: 3px solid white;
+            margin-bottom: 12px;
+        }
+
+            .hoja {
+                box-shadow: none;
+            }
+
+            .boton {
+                display: none;
+            }
+        
+            body {
+                padding: 10px 5px;
+            }
+
+            .encabezado {
+                text-align: center;
+            }
+
+            .encabezado h1 {
+                font-size: 25px;
+            }
+
+            button {
+                background-color: #15334d;
+                color: white;
+                padding: 10px;
+                border-radius: 5px;
+            }
+        
+    </style>
+
 <style>
-* { box-sizing: border-box; }
-body { margin:0; font-family:Arial,sans-serif; background:#f2f2f7; color:#202038; }
-header { background:#171b3d; padding:18px 7%; }
-header a { color:white; text-decoration:none; font-weight:bold; }
-main { max-width:1050px; margin:35px auto; padding:25px; }
-h1 { color:#353581; text-align:center; }
-p { line-height:1.6; }
-.volver { display:inline-block; margin:10px 0 25px; color:#353581; }
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-article{background:white;padding:20px;border-radius:12px}
-article h2{color:#353581}
-@media(max-width:600px){.grid{grid-template-columns:1fr}}
+    body {
+        padding-top: 60px;
+    }
+
+    .volver-inicio {
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        z-index: 99999;
+        padding: 10px 17px;
+        background-color: #b8d4e8;
+        color: #203247;
+        border: 1px solid #d5e5f1;
+        border-radius: 25px;
+        text-decoration: none;
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+        font-weight: bold;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
+    }
+
+    .volver-inicio:hover {
+        background-color: #ffffff;
+        color: #203247;
+    }
+
+    @media print {
+        .volver-inicio { display: none; }
+    }
 </style>
+
 </head>
+
 <body>
-<header><a href="../proyectos.html">← Volver a mis proyectos</a></header>
-<main>
-<h1>Restaurante26</h1>
-<p>Proyecto académico de bases de datos para organizar la información de un restaurante.</p>
-<section class="grid">
-<article><h2>Clientes</h2><p>Almacena los datos básicos de las personas que visitan el restaurante.</p></article>
-<article><h2>Platos</h2><p>Registra el nombre, precio y descripción de los platos del menú.</p></article>
-<article><h2>Pedidos</h2><p>Permite relacionar los clientes con los pedidos realizados.</p></article>
-<article><h2>Consultas SQL</h2><p>Se practican consultas SELECT, filtros, agrupaciones y subconsultas.</p></article>
-</section>
-<p><strong>Tecnologías:</strong> MySQL y phpMyAdmin.</p>
-</main>
+    <a href="../index.html" class="volver-inicio">← Volver al inicio</a>
+
+<div class="hoja">
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+        <div class="row align-items-center">
+            <div class="col-md-3 text-center">
+                <div class="foto d-flex align-items-center justify-content-center mx-auto"
+                     style="background-color: #dce3e9; color: #15334d;">
+                    <img src="9d9b34b7-bf47-4ee7-8fdc-1c06584552e0.jpg" alt="" class="foto">
+                </div>
+            </div>
+
+            <div class="col-md-9">
+                <h1>José Miguel Sánchez Uribe</h1>
+                <p>Técnico en Análisis y Desarrollo de Software</p>
+                <p>Estudiante del Tecnólogo en ADSO - SENA</p>
+            </div>
+        </div>
+    </header>
+
+    <div class="row g-0">
+
+        <!-- LO DE LA IZQUIERDA -->
+        <aside class="col-md-3 lateral">
+
+            <h3 style="margin-top: 0;">Contacto</h3>
+
+            <p class="dato"> josemiguelsanchez035@gmail.com</p>
+            <p class="dato"> 324 271 5251</p>
+            <p class="dato">📍 Medellín, Antioquia</p>
+
+            <hr>
+
+            <h3>Habilidades</h3>
+            <ul>
+                <li>Responsabilidad</li>
+                <li>Puntualidad</li>
+                <li>Trabajo en equipo</li>
+                <li>Proactividad</li>
+                <li>Disciplina</li>
+                <li>Disposición para aprender</li>
+            </ul>
+
+            <hr>
+
+            <h3>Conocimientos</h3>
+            <ul>
+                <li>Python básico</li>
+                <li>SQL básico</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Soporte técnico básico</li>
+            </ul>
+
+            <hr>
+
+            <h3>Idiomas</h3>
+            <p>Español: nativo</p>
+            <p>Inglés: formación de tres niveles en el SENA</p>
+
+        </aside>
+
+        <!-- LO DEL CENTRO -->
+        <main class="col-md-6 principal">
+
+            <h2 class="titulo" style="margin-top: 0;">
+                Perfil profesional
+            </h2>
+
+            <p style="font-size: 13px; text-align: justify;">
+                Soy una persona responsable, respetuosa y comprometida
+                con mi aprendizaje. Soy técnico en Análisis y Desarrollo
+                de Software y actualmente curso el tecnólogo en el SENA.
+                Tengo conocimientos básicos de programación y desarrollo
+                web. Me interesa seguir aprendiendo, fortalecer mis
+                habilidades y adquirir experiencia en el área de tecnología.
+            </p>
+
+            <h2 class="titulo">Formación académica</h2>
+
+            <div class="formacion">
+                <strong>Tecnólogo en Análisis y Desarrollo de Software</strong>
+                <p class="mb-1">SENA</p>
+                <span class="fecha">Actualmente en etapa lectiva</span>
+            </div>
+
+            <div class="formacion">
+                <strong>Técnico en Análisis y Desarrollo de Software</strong>
+                <p class="mb-1">SENA</p>
+            </div>
+
+            <div class="formacion">
+                <strong>Bachiller académico</strong>
+                <p class="mb-1">I.E. Gilberto Alzate Avendaño</p>
+                <span class="fecha">Finalizado en 2025</span>
+            </div>
+
+            <h2 class="titulo">Experiencia laboral</h2>
+
+            <div class="experiencia">
+                <strong>Auxiliar de ventas</strong>
+                <p class="mb-1">Maxitodo</p>
+                <p>
+                    Apoyo en actividades de ventas, atención a clientes
+                    y colaboración en las tareas del establecimiento.
+                </p>
+            </div>
+
+            <div class="experiencia">
+                <strong>Ayudante de albañil</strong>
+                <p>
+                    Apoyo en labores de construcción, organización de
+                    materiales y colaboración en las actividades asignadas.
+                </p>
+            </div>
+
+            <h2 class="titulo">Cursos complementarios</h2>
+
+            <div class="curso">
+                <strong>Cómo utilizar la inteligencia artificial</strong>
+                <p class="mb-0">Formación complementaria</p>
+            </div>
+
+            <div class="curso">
+                <strong>Inglés</strong>
+                <p class="mb-0">Tres niveles de formación en el SENA</p>
+            </div>
+
+        </main>
+
+        <!-- COLUMNA DERECHA -->
+        <aside class="col-md-3 derecha">
+
+            <h3 class="text-center" style="font-size: 17px;">
+                Perfil tecnológico
+            </h3>
+
+            <div class="proyecto">
+                <h4>Programación</h4>
+                <p>
+                    Conocimientos básicos de Python para comprender
+                    la lógica de programación y desarrollar ejercicios.
+                </p>
+            </div>
+
+            <div class="proyecto">
+                <h4>Bases de datos</h4>
+                <p>
+                    Conocimientos iniciales de SQL y manejo de bases
+                    de datos durante el proceso de formación.
+                </p>
+            </div>
+
+            <div class="proyecto">
+                <h4>Desarrollo web</h4>
+                <p>
+                    Creación de páginas web utilizando HTML y CSS,
+                    con interés en mejorar el diseño y la estructura.
+                </p>
+            </div>
+
+            <div class="proyecto">
+                <h4>Objetivo profesional</h4>
+                <p>
+                    Obtener una oportunidad de aprendizaje en el área
+                    de tecnología para aplicar mis conocimientos,
+                    adquirir experiencia y continuar creciendo
+                    profesionalmente.
+                </p>
+            </div>
+
+            <h3 class="text-center mt-4" style="font-size: 16px;">
+                Hoja de vida
+            </h3>
+
+            <p style="font-size: 12px; text-align: center;">
+                Preparado para oportunidades de aprendizaje
+                en el área de tecnología.
+            </p>
+
+            
+              <button>Imprimir / Guardar en PDF</button> 
+            
+
+        </aside>
+
+    </div>
+</div>
+
 </body>
 </html>

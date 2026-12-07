@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | SocialStock</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <a href="../index.html" class="volver-inicio">← Volver al inicio</a>
+    <header>
+        <h1>SocialStock</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="productos.html">Productos</a>
+            <a href="contactos.html" class="activo">Contacto</a>
+            <button id="tema">🌙 Modo oscuro</button>
+        </nav>
+    </header>
+
+    <main class="contenido">
+        <section class="contacto-layout">
+            <div class="contacto-info">
+                <span class="etiqueta">Estamos para ayudarte</span>
+                <h2>¿Necesitas ayuda?</h2>
+                <p>Estamos trabajando para darte una experiencia sencilla y organizada para vendedores y clientes.</p>
+                <p>Escríbenos tus dudas o comentarios mediante el formulario.</p>
+            </div>
+
+            <div class="panel formulario">
+                <h2>Envíanos un mensaje</h2>
+                <form>
+                    <label for="nombre">Nombre</label>
+                    <input type="text" name="nombre" id="nombre" placeholder="Tu nombre" required>
+
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" name="correo" id="correo" placeholder="tunombre@correo.com" required>
+
+                    <label for="asunto">Asunto</label>
+                    <input type="text" name="asunto" id="asunto" placeholder="¿Sobre qué deseas escribir?" required>
+
+                    <label for="mensaje">Mensaje</label>
+                    <textarea name="mensaje" id="mensaje" placeholder="Escribe tu mensaje..." required></textarea>
+
+                    <button type="submit">Enviar mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 SocialStock | Organiza tu negocio</p>
+    </footer>
+    <script src="js/app.js"></script>
+</body>
+</html>
